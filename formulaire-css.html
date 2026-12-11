@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription au Jeu</title>
+  <link rel="stylesheet" href="formulaire.css">
+</head>
+<body>
+    <h1>Bienvenue dans le jeu !</h1>
+  <h2>Inscription pour jouer</h2>
+
+  <form id="signupForm">
+    <input type="text" name="nom" placeholder=" nom" required>
+    <input type="text" name="prenom" placeholder=" prenom" required>
+    <button type="souscrire">Jouer</button>
+    <button type="quitter">Quitter</button>
+  </form>
+  <script>
+    document.getElementById('signupForm').addEventListener('submit', function(event) {
+      event.preventDefault(); 
+      window.location.href="projet-css.html";
+    });
+    </script>
+</body>
+</html>
